@@ -1,0 +1,19 @@
+.cards-container {
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+}
+
+.cards-container {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .cards-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+*{
+    background-color: rgb(238, 238, 238);
+}

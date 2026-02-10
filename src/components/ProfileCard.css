@@ -1,0 +1,28 @@
+.card{
+    border: 2px solid;
+    padding: 1rem;
+    margin: 1rem;
+    box-shadow:5px 5px rgb(188, 188, 188);
+    text-align: center;
+    background-color: white;
+    border-radius: 10PX;
+}
+
+.name{
+    font-weight:500;
+    background-color: white;
+
+}
+
+.description{
+    color: gray;
+    background-color: white;
+
+}
+.avatar{
+    background-color: rgb(165, 165, 165);
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 7px;
+    color: white;
+}

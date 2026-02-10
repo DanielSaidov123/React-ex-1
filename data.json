@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Yosef",
+        "description": "Yosef is a software developer with a passion for creating innovative solutions.",
+        "person": "Teacher"
+    },
+    {
+        "name": "Sarah",
+        "description": "Sarah is a graphic designer who specializes in creating visually appealing.",
+        "person": "Friend"
+    },
+    {
+        "name": "David",
+        "description": "David is a data scientist specializing in machine learning and AI insights.",
+        "person": "student"
+    },
+    {
+        "name": "Emily",
+        "description": "Emily is a product manager focused on user-centric design and market strategy.",
+        "person": "Friend"
+    },
+    {
+        "name": "James",
+        "description": "James is a DevOps engineer specializing in cloud infrastructure and automation.",
+        "person": "student"
+    },
+    {
+        "name": "Yosef",
+        "description": "Yosef is a software developer with a passion for creating innovative solutions.",
+        "person": "Teacher"
+    },
+    {
+        "name": "Yosef",
+        "description": "Yosef is a software developer with a passion for creating innovative solutions.",
+        "person": "Teacher"
+    },
+    {
+        "name": "Sarah",
+        "description": "Sarah is a graphic designer who specializes in creating visually appealing.",
+        "person": "Friend"
+    },
+    {
+        "name": "David",
+        "description": "David is a data scientist specializing in machine learning and AI insights.",
+        "person": "student"
+    },
+    {
+        "name": "Emily",
+        "description": "Emily is a product manager focused on user-centric design and market strategy.",
+        "person": "Friend"
+    },
+    {
+        "name": "James",
+        "description": "James is a DevOps engineer specializing in cloud infrastructure and automation.",
+        "person": "student"
+    },
+    {
+        "name": "Yosef",
+        "description": "Yosef is a software developer with a passion for creating innovative solutions.",
+        "person": "Teacher"
+    }
+]

@@ -1,0 +1,8 @@
+nav{
+    display: flex;
+    justify-content:space-between;
+    padding: 1rem 1rem;
+    border:  1px solid ;
+    background-color: rgba(117, 117, 117, 0.415);
+}
+
